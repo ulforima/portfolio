@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <title>Обратная связь</title>
+    <link rel="stylesheet" href="style_form.css">
+</head>
+
+<body>
+  <h1>
+    <span class="slogan">Обратная связь со мной</span>
+  </h1>
+
+  <p class="buttons">
+    <a class="btn" href="index_2.html">Вернуться на главную</a>
+  </p>
+
+  <p>Пожалуйста, заполните форму ниже, чтобы мы могли с вами связаться</p>
+  <hr>
+
+  <form action="submit_feedback.php" method="POST" style="background-color: #000000; padding: 20px; max-width: 500px;">
+    <h2>Ваши данные</h2>
+    <ul style="list-style: none; padding: 0;">
+      <li>
+        <label for="firstname">Имя:</label><br>
+        <input type="text" id="firstname" name="firstname" required>
+      </li>
+      <li>
+        <label for="lastname">Фамилия:</label><br>
+        <input type="text" id="lastname" name="lastname" required>
+      </li>
+      <li>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required>
+      </li>
+      <li>
+        <label for="message">Ваши пожелания или причина обращения:</label><br>
+        <textarea id="message" name="message" rows="6" maxlength="1000" placeholder="Напишите здесь (лимит 1000 символов)..." required></textarea>
+      </li>
+    </ul>
+<p class="buttons">
+    <a class="btn" href="thankyou.html">Отправить форму</a>
+    <input type="reset" class="btn" value="Очистить форму">
+</p>
+  </form>
+  <hr>
+<footer>
+    <p>© 2026 Егорова Софья</p>
+    <p>
+        <a href="https://vk.ru/ulforima" target="_blank">VK</a> |
+        <a href="https://t.me/ulforima" target="_blank">Telegram</a> |
+        <a href="https://id.yandex.ru" target="_blank">Email</a>
+    </p>
+
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
